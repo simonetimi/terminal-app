@@ -1,12 +1,11 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { DisplayArea } from './components/display-area/display-area';
+import { InputArea } from './components/input-area/input-area';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.css',
+  imports: [DisplayArea, InputArea],
 })
-export class App {
-  protected readonly title = signal('terminal');
-}
+export class App {}
